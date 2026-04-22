@@ -1,19 +1,45 @@
 <!-- HERO SECTION -->
 <section class="hero">
   <div class="hero-overlay"></div>
+
+  <!-- Animated diagonal lines (brand "l&iacute;neas de acci&oacute;n") -->
+  <div class="hero-lines">
+    <div class="line line-1"></div>
+    <div class="line line-2"></div>
+    <div class="line line-3"></div>
+    <div class="line line-4"></div>
+    <div class="line line-5"></div>
+  </div>
+
+  <!-- Floating diamonds -->
+  <div class="hero-diamonds">
+    <span class="floating-diamond fd-1">&#9670;</span>
+    <span class="floating-diamond fd-2">&#9670;</span>
+    <span class="floating-diamond fd-3">&#9670;</span>
+    <span class="floating-diamond fd-4">&#9670;</span>
+    <span class="floating-diamond fd-5">&#9670;</span>
+    <span class="floating-diamond fd-6">&#9670;</span>
+  </div>
+
+  <!-- Football field lines subtle bg -->
+  <div class="field-lines">
+    <div class="center-circle"></div>
+    <div class="center-line"></div>
+  </div>
+
   <div class="hero-content">
-    <div class="hero-badge">
-      <span class="diamond">&#9670;</span>
+    <div class="hero-badge anim-fade-down">
+      <span class="diamond diamond-spin">&#9670;</span>
       <span>SINCE 2026</span>
     </div>
     <h1 class="hero-title">
-      <span class="line-laliga">LALIGA</span>
-      <span class="line-nextgen">NEXT GEN</span>
+      <span class="line-laliga anim-title-left">LALIGA</span>
+      <span class="line-nextgen anim-title-right">NEXT GEN</span>
     </h1>
-    <p class="hero-claim">"El mejor fichaje ya est&aacute; en casa"</p>
-    <p class="hero-sub">La primera competici&oacute;n independiente para equipos filiales del f&uacute;tbol profesional espa&ntilde;ol</p>
-    <div class="hero-actions">
-      <a routerLink="/valor" class="btn-primary">Descubre el proyecto</a>
+    <p class="hero-claim anim-fade-up">"El mejor fichaje ya est&aacute; en casa"</p>
+    <p class="hero-sub anim-fade-up-delay">La primera competici&oacute;n independiente para equipos filiales del f&uacute;tbol profesional espa&ntilde;ol</p>
+    <div class="hero-actions anim-fade-up-delay-2">
+      <a routerLink="/valor" class="btn-primary btn-glow">Descubre el proyecto</a>
       <a routerLink="/equipos" class="btn-outline">Ver equipos</a>
     </div>
   </div>
@@ -27,19 +53,19 @@
 <section class="section concepto">
   <div class="container">
     <div class="concepto-grid">
-      <div class="concepto-left">
+      <div class="concepto-left" appScrollReveal>
         <span class="section-label">El concepto</span>
         <h2 class="section-title">Una nueva era para el f&uacute;tbol de cantera</h2>
-        <div class="gold-line"></div>
+        <div class="gold-line gold-line-anim"></div>
       </div>
       <div class="concepto-right">
-        <p class="concepto-text">
+        <p class="concepto-text" [appScrollReveal]="100">
           LaLiga Next Gen nace como una competici&oacute;n <strong>disruptiva e independiente</strong> para los equipos filiales del f&uacute;tbol profesional en Espa&ntilde;a.
         </p>
-        <p class="concepto-text">
+        <p class="concepto-text" [appScrollReveal]="200">
           Eliminamos la desigualdad competitiva actual y protegemos el legado de los clubes hist&oacute;ricos, transformando el talento joven en un <strong>producto de entretenimiento premium</strong>.
         </p>
-        <div class="concepto-stats">
+        <div class="concepto-stats" [appScrollReveal]="300">
           <div class="stat">
             <span class="stat-number">17M&euro;</span>
             <span class="stat-label">Presupuesto medio equipos Primera RFEF</span>
@@ -50,7 +76,7 @@
             <span class="stat-label">Presupuesto medio clubes hist&oacute;ricos</span>
           </div>
         </div>
-        <p class="concepto-caption">La brecha financiera que justifica una nueva liga</p>
+        <p class="concepto-caption" [appScrollReveal]="400">La brecha financiera que justifica una nueva liga</p>
       </div>
     </div>
   </div>
@@ -59,26 +85,26 @@
 <!-- PILARES -->
 <section class="section pilares">
   <div class="container">
-    <span class="section-label">Pilares de marca</span>
-    <h2 class="section-title">Construido sobre cuatro pilares</h2>
+    <span class="section-label" appScrollReveal>Pilares de marca</span>
+    <h2 class="section-title" [appScrollReveal]="100">Construido sobre cuatro pilares</h2>
     <div class="pilares-grid">
-      <div class="pilar">
-        <div class="pilar-icon">&#9670;</div>
+      <div class="pilar" [appScrollReveal]="0">
+        <div class="pilar-icon diamond-pulse">&#9670;</div>
         <h3>Talento</h3>
         <p>El jugador sub-23 es el protagonista. La marca lo eleva a activo medi&aacute;tico y comercial.</p>
       </div>
-      <div class="pilar">
-        <div class="pilar-icon">&#9670;</div>
+      <div class="pilar" [appScrollReveal]="150">
+        <div class="pilar-icon diamond-pulse">&#9670;</div>
         <h3>Excelencia</h3>
         <p>Est&eacute;tica premium que comunica que lo que ocurre aqu&iacute; importa. Cada partido, cada jugador.</p>
       </div>
-      <div class="pilar">
-        <div class="pilar-icon">&#9670;</div>
+      <div class="pilar" [appScrollReveal]="300">
+        <div class="pilar-icon diamond-pulse">&#9670;</div>
         <h3>Futuro</h3>
         <p>Visualmente orientada a la Generaci&oacute;n Z: digital-first, narrativa individual, global.</p>
       </div>
-      <div class="pilar">
-        <div class="pilar-icon">&#9670;</div>
+      <div class="pilar" [appScrollReveal]="450">
+        <div class="pilar-icon diamond-pulse">&#9670;</div>
         <h3>Legado</h3>
         <p>Proteger el f&uacute;tbol tradicional es parte del ADN. Progreso y ra&iacute;ces en equilibrio.</p>
       </div>
@@ -89,7 +115,7 @@
 <!-- STAR SYSTEM PREVIEW -->
 <section class="section star-system">
   <div class="container">
-    <div class="star-header">
+    <div class="star-header" appScrollReveal>
       <div>
         <span class="section-label">Star-System</span>
         <h2 class="section-title">De la cantera al estrellato</h2>
@@ -97,10 +123,10 @@
       </div>
     </div>
     <div class="star-cards">
-      <div class="star-card">
+      <div class="star-card" [appScrollReveal]="0">
         <div class="star-card-img">
           <div class="star-placeholder">
-            <span class="diamond-big">&#9670;</span>
+            <span class="diamond-big diamond-pulse">&#9670;</span>
           </div>
         </div>
         <div class="star-card-info">
@@ -109,10 +135,10 @@
           <span class="star-club">FC Barcelona Atl&egrave;tic</span>
         </div>
       </div>
-      <div class="star-card">
+      <div class="star-card" [appScrollReveal]="150">
         <div class="star-card-img">
           <div class="star-placeholder">
-            <span class="diamond-big">&#9670;</span>
+            <span class="diamond-big diamond-pulse">&#9670;</span>
           </div>
         </div>
         <div class="star-card-info">
@@ -121,10 +147,10 @@
           <span class="star-club">Real Madrid Castilla</span>
         </div>
       </div>
-      <div class="star-card">
+      <div class="star-card" [appScrollReveal]="300">
         <div class="star-card-img">
           <div class="star-placeholder">
-            <span class="diamond-big">&#9670;</span>
+            <span class="diamond-big diamond-pulse">&#9670;</span>
           </div>
         </div>
         <div class="star-card-info">
@@ -141,7 +167,7 @@
 <section class="section audiovisual">
   <div class="container">
     <div class="av-grid">
-      <div class="av-content">
+      <div class="av-content" appScrollReveal>
         <span class="section-label">Experiencia Audiovisual</span>
         <h2 class="section-title">M&aacute;s que partidos, historias</h2>
         <p class="section-subtitle">No vendemos solo partidos, sino historias de superaci&oacute;n personal y deportiva. Contenido tipo docu-serie que narra el camino de cada talento.</p>
@@ -160,9 +186,9 @@
           </div>
         </div>
       </div>
-      <div class="av-visual">
+      <div class="av-visual" [appScrollReveal]="200">
         <div class="av-placeholder">
-          <div class="play-btn">&#9654;</div>
+          <div class="play-btn play-btn-pulse">&#9654;</div>
           <span>PR&Oacute;XIMAMENTE</span>
         </div>
       </div>
@@ -172,12 +198,12 @@
 
 <!-- CTA FINAL -->
 <section class="section cta-final">
-  <div class="container cta-container">
-    <div class="cta-diamond">&#9670;</div>
+  <div class="container cta-container" appScrollReveal>
+    <div class="cta-diamond diamond-spin">&#9670;</div>
     <h2>El futuro del f&uacute;tbol espa&ntilde;ol empieza aqu&iacute;</h2>
     <p>Desc&uacute;brelos antes que nadie. Sigue su camino desde el principio.</p>
     <div class="cta-actions">
-      <a routerLink="/about" class="btn-primary">Con&oacute;cenos</a>
+      <a routerLink="/about" class="btn-primary btn-glow">Con&oacute;cenos</a>
       <a routerLink="/equipos" class="btn-outline">Ver equipos</a>
     </div>
   </div>
