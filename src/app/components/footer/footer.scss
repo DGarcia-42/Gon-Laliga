@@ -1,0 +1,114 @@
+footer {
+  background: var(--gris-profundo);
+  border-top: 1px solid var(--gris-medio);
+  padding: 64px 0 32px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+
+.footer-brand {
+  max-width: 320px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+
+  .logo-diamond {
+    color: var(--oro-nextgen);
+    font-size: 1.5rem;
+  }
+
+  .logo-laliga {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: var(--blanco-nieve);
+  }
+
+  .logo-nextgen {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--oro-nextgen);
+  }
+}
+
+.footer-claim {
+  font-style: italic;
+  color: var(--oro-nextgen);
+  font-size: 0.9rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 64px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  h4 {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--oro-nextgen);
+    margin-bottom: 4px;
+  }
+
+  a, span {
+    font-size: 0.85rem;
+    color: var(--gris-claro);
+    transition: color 0.3s;
+
+    &:hover {
+      color: var(--blanco-nieve);
+    }
+  }
+}
+
+.footer-bottom {
+  text-align: center;
+
+  .gold-line {
+    width: 100%;
+    height: 1px;
+    background: var(--gris-medio);
+    margin-bottom: 24px;
+  }
+
+  p {
+    font-size: 0.75rem;
+    color: var(--gris-claro);
+    letter-spacing: 0.5px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+}

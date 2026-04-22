@@ -1,0 +1,149 @@
+// HERO
+.equipos-hero {
+  padding: 160px 0 80px;
+  background: linear-gradient(135deg, var(--negro-elite) 0%, var(--gris-profundo) 100%);
+
+  .section-title {
+    max-width: 600px;
+  }
+
+  .gold-line {
+    margin: 24px 0;
+  }
+}
+
+.equipos-hero-text {
+  font-size: 1.1rem;
+  color: var(--gris-claro);
+  line-height: 1.7;
+  max-width: 600px;
+}
+
+// EQUIPOS SECTION
+.equipos-section {
+  background: var(--negro-elite);
+}
+
+.equipos-count {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 48px;
+
+  .count-number {
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--oro-nextgen);
+  }
+
+  .count-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--gris-claro);
+  }
+}
+
+.equipos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.equipo-card {
+  background: var(--gris-profundo);
+  border: 1px solid var(--gris-medio);
+  padding: 32px;
+  transition: border-color 0.3s, transform 0.3s;
+
+  &:hover {
+    border-color: var(--oro-nextgen);
+    transform: translateY(-4px);
+
+    .equipo-badge .diamond {
+      color: var(--oro-nextgen);
+    }
+  }
+}
+
+.equipo-badge {
+  margin-bottom: 20px;
+
+  .diamond {
+    font-size: 2rem;
+    color: var(--gris-medio);
+    transition: color 0.3s;
+  }
+}
+
+.equipo-info {
+  h3 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+}
+
+.equipo-matriz {
+  font-size: 0.75rem;
+  color: var(--oro-nextgen);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.equipo-details {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(58, 58, 60, 0.5);
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+.detail-label {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--gris-claro);
+}
+
+.detail-value {
+  font-size: 0.85rem;
+  color: var(--blanco-nieve);
+  font-weight: 500;
+}
+
+// INFO
+.equipos-info {
+  background: var(--gris-profundo);
+}
+
+.cta-diamond {
+  font-size: 2rem;
+  color: var(--oro-nextgen);
+  margin-bottom: 24px;
+}
+
+// RESPONSIVE
+@media (max-width: 1024px) {
+  .equipos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .equipos-grid {
+    grid-template-columns: 1fr;
+  }
+}

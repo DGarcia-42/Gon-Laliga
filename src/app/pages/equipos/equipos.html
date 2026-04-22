@@ -1,0 +1,60 @@
+<!-- HERO -->
+<section class="equipos-hero">
+  <div class="container">
+    <span class="section-label">La competici&oacute;n</span>
+    <h1 class="section-title">Equipos de LaLiga Next Gen</h1>
+    <div class="gold-line"></div>
+    <p class="equipos-hero-text">
+      Las mejores filiales del f&uacute;tbol profesional espa&ntilde;ol compitiendo entre s&iacute; en una liga propia. El escaparate definitivo para el talento sub-23.
+    </p>
+  </div>
+</section>
+
+<!-- GRID DE EQUIPOS -->
+<section class="section equipos-section">
+  <div class="container">
+    <div class="equipos-count">
+      <span class="count-number">{{ equipos.length }}</span>
+      <span class="count-label">EQUIPOS PARTICIPANTES</span>
+    </div>
+
+    <div class="equipos-grid">
+      @for (equipo of equipos; track equipo.nombre) {
+        <div class="equipo-card">
+          <div class="equipo-badge">
+            <span class="diamond">&#9670;</span>
+          </div>
+          <div class="equipo-info">
+            <h3>{{ equipo.nombre }}</h3>
+            <span class="equipo-matriz">{{ equipo.clubMatriz }}</span>
+            <div class="equipo-details">
+              <div class="detail">
+                <span class="detail-label">CIUDAD</span>
+                <span class="detail-value">{{ equipo.ciudad }}</span>
+              </div>
+              <div class="detail">
+                <span class="detail-label">ESTADIO</span>
+                <span class="detail-value">{{ equipo.estadio }}</span>
+              </div>
+              <div class="detail">
+                <span class="detail-label">FUNDACI&Oacute;N</span>
+                <span class="detail-value">{{ equipo.fundacion }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- INFO ADICIONAL -->
+<section class="section equipos-info">
+  <div class="container" style="text-align: center; max-width: 800px;">
+    <div class="cta-diamond">&#9670;</div>
+    <h2 class="section-title">El futuro compite aqu&iacute;</h2>
+    <p class="section-subtitle" style="margin: 0 auto;">
+      Cada equipo trae consigo la filosof&iacute;a de su club matriz, su estilo de juego y sus j&oacute;venes promesas. LaLiga Next Gen es donde las futuras estrellas dan sus primeros pasos hacia la &eacute;lite.
+    </p>
+  </div>
+</section>
