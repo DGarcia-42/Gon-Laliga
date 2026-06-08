@@ -1,12 +1,18 @@
 <nav [class.scrolled]="scrolled()" [class.menu-open]="menuOpen()">
   <div class="nav-container">
-    <a routerLink="/" class="nav-logo" (click)="closeMenu()">
-      <span class="logo-diamond">&#9670;</span>
-      <div class="logo-text">
-        <span class="logo-laliga">LALIGA</span>
-        <span class="logo-nextgen">NEXT GEN</span>
-      </div>
-    </a>
+    <div class="nav-brand">
+      <a routerLink="/" class="nav-logo" (click)="closeMenu()">
+        <span class="logo-diamond">&#9670;</span>
+        <div class="logo-text">
+          <span class="logo-laliga">LALIGA</span>
+          <span class="logo-nextgen">NEXT GEN</span>
+        </div>
+      </a>
+      <span class="nav-moeve">
+        <span class="moeve-by">by</span>
+        <img src="/images/moeve-logo.png" alt="Moeve" class="moeve-logo" />
+      </span>
+    </div>
 
     <button class="nav-toggle" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen()" aria-label="Menu">
       <span class="bar"></span>

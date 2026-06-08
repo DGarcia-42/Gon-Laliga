@@ -319,6 +319,26 @@
   flex-wrap: wrap;
 }
 
+.hero-partner {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  span {
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--gris-claro);
+  }
+}
+
+.hero-moeve-logo {
+  height: 30px;
+  width: auto;
+}
+
 .hero-scroll-indicator {
   position: absolute;
   bottom: 32px;

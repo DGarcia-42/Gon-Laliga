@@ -29,12 +29,40 @@ nav {
   justify-content: space-between;
 }
 
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
 .nav-logo {
   display: flex;
   align-items: center;
   gap: 10px;
   text-decoration: none;
   color: var(--blanco-nieve);
+}
+
+.nav-moeve {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding-left: 14px;
+  border-left: 1px solid var(--gris-medio);
+}
+
+.moeve-by {
+  font-size: 0.55rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gris-claro);
+}
+
+.moeve-logo {
+  height: 20px;
+  width: auto;
+  display: block;
 }
 
 .logo-diamond {
