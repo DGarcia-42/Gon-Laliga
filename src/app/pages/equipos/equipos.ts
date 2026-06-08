@@ -7,6 +7,7 @@ interface Equipo {
   fundacion: string;
   clubMatriz: string;
   categoria: string;
+  logo?: string;
 }
 
 @Component({
@@ -23,7 +24,8 @@ export class Equipos {
       estadio: 'Alfredo Di St\u00E9fano',
       fundacion: '1930',
       clubMatriz: 'Real Madrid CF',
-      categoria: 'Filial'
+      categoria: 'Filial',
+      logo: '/equipos/real-madrid.jpg'
     },
     {
       nombre: 'FC Barcelona Atl\u00E8tic',
@@ -31,7 +33,8 @@ export class Equipos {
       estadio: 'Estadi Johan Cruyff',
       fundacion: '1970',
       clubMatriz: 'FC Barcelona',
-      categoria: 'Filial'
+      categoria: 'Filial',
+      logo: '/equipos/barcelona.jpg'
     },
     {
       nombre: 'Atl\u00E9tico de Madrid B',
@@ -39,7 +42,8 @@ export class Equipos {
       estadio: 'Cerro del Espino',
       fundacion: '1964',
       clubMatriz: 'Atl\u00E9tico de Madrid',
-      categoria: 'Filial'
+      categoria: 'Filial',
+      logo: '/equipos/atletico.jpg'
     },
     {
       nombre: 'Athletic Club B',
@@ -47,7 +51,8 @@ export class Equipos {
       estadio: 'Lezama',
       fundacion: '1964',
       clubMatriz: 'Athletic Club',
-      categoria: 'Filial'
+      categoria: 'Filial',
+      logo: '/equipos/athletic.jpg'
     },
     {
       nombre: 'Real Sociedad B',
@@ -55,7 +60,8 @@ export class Equipos {
       estadio: 'Zubieta',
       fundacion: '1960',
       clubMatriz: 'Real Sociedad',
-      categoria: 'Filial'
+      categoria: 'Filial',
+      logo: '/equipos/real-sociedad.jpg'
     },
     {
       nombre: 'Real Betis Deportivo',
@@ -87,7 +93,8 @@ export class Equipos {
       estadio: 'Ciudad Deportiva de Paterna',
       fundacion: '1944',
       clubMatriz: 'Valencia CF',
-      categoria: 'Filial'
+      categoria: 'Filial',
+      logo: '/equipos/valencia.jpg'
     },
     {
       nombre: 'RC Celta B',
@@ -95,7 +102,8 @@ export class Equipos {
       estadio: 'Ciudad Deportiva Afouteza',
       fundacion: '1948',
       clubMatriz: 'RC Celta de Vigo',
-      categoria: 'Filial'
+      categoria: 'Filial',
+      logo: '/equipos/celta.jpg'
     },
     {
       nombre: 'RCD Espanyol B',
@@ -112,6 +120,15 @@ export class Equipos {
       fundacion: '1929',
       clubMatriz: 'RC Deportivo',
       categoria: 'Filial'
+    },
+    {
+      nombre: 'Osasuna Promesas',
+      ciudad: 'Pamplona',
+      estadio: 'Tajonar',
+      fundacion: '1962',
+      clubMatriz: 'CA Osasuna',
+      categoria: 'Filial',
+      logo: '/equipos/osasuna.jpg'
     }
   ];
 }

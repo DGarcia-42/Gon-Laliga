@@ -22,7 +22,11 @@
       @for (equipo of equipos; track equipo.nombre) {
         <div class="equipo-card">
           <div class="equipo-badge">
-            <span class="diamond">&#9670;</span>
+            @if (equipo.logo) {
+              <img [src]="equipo.logo" [alt]="'Escudo de ' + equipo.nombre" class="equipo-logo" loading="lazy" />
+            } @else {
+              <span class="diamond">&#9670;</span>
+            }
           </div>
           <div class="equipo-info">
             <h3>{{ equipo.nombre }}</h3>

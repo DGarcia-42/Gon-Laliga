@@ -239,7 +239,10 @@
   justify-content: center;
   text-align: center;
   overflow: hidden;
-  background: linear-gradient(135deg, var(--negro-elite) 0%, var(--gris-profundo) 50%, var(--negro-elite) 100%);
+  background:
+    linear-gradient(180deg, rgba(13, 13, 13, 0.85) 0%, rgba(13, 13, 13, 0.6) 45%, rgba(13, 13, 13, 0.88) 100%),
+    url('/images/match-action.jpg') center center / cover no-repeat,
+    linear-gradient(135deg, var(--negro-elite) 0%, var(--gris-profundo) 50%, var(--negro-elite) 100%);
 }
 
 .hero-overlay {
@@ -590,7 +593,9 @@
 }
 
 .av-placeholder {
+  position: relative;
   aspect-ratio: 16/9;
+  overflow: hidden;
   background: var(--negro-elite);
   border: 1px solid var(--gris-medio);
   display: flex;
@@ -607,7 +612,37 @@
       background: var(--oro-nextgen);
       color: var(--negro-elite);
     }
+
+    .av-photo {
+      transform: scale(1.05);
+    }
   }
+}
+
+.av-placeholder-photo {
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(13, 13, 13, 0.25) 0%, rgba(13, 13, 13, 0.65) 100%);
+    z-index: 1;
+  }
+
+  .play-btn,
+  span {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+.av-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .play-btn {

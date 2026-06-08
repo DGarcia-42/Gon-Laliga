@@ -63,6 +63,10 @@
     .equipo-badge .diamond {
       color: var(--oro-nextgen);
     }
+
+    .equipo-logo {
+      transform: scale(1.08);
+    }
   }
 }
 
@@ -74,6 +78,14 @@
     color: var(--gris-medio);
     transition: color 0.3s;
   }
+}
+
+.equipo-logo {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  border-radius: 8px;
+  transition: transform 0.3s;
 }
 
 .equipo-info {
